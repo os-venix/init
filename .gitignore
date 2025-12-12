@@ -1,0 +1,16 @@
+# Output binary directory
+out/
+
+# Intermediate build artifacts
+build/
+
+# Generic C build products
+*.o
+*.a
+*.so
+*.out
+
+# Editor junk
+*.swp
+*.swo
+*~
